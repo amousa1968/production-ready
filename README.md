@@ -1,5 +1,3 @@
-# production-ready
-example repository structure
 #### example repository structure 
 
 Developer Commit
